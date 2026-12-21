@@ -1,0 +1,23 @@
+[project]
+name = "ai-agent-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Harshavardhan S Patil", email = "123251790+harshavardhan194@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "deepeval>=4.3.7",
+    "dotenv>=0.9.9",
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-openai>=1.8.5",
+]
+
+[project.scripts]
+ai-agent-project = "ai_agent_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
