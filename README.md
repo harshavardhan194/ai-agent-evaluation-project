@@ -90,8 +90,9 @@ Gemini `gemini-flash-lite-latest` as both agent and judge, threshold 0.8:
 
 | Metric | Average score | Pass rate |
 |---|---|---|
-| Task Completion | 0.79 | 5/7 (71.4%) |
-| Step Efficiency | 0.74 | 3/7 (42.9%) |
+| Task Completion | 0.92 | 6/7 (87.5%) |
+| Step Efficiency | 0.97 | 6/7 (87.5%) |
+
 
 Known failure modes:
 
