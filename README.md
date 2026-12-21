@@ -1,4 +1,4 @@
-# AI Agent Project — Refund Support Agent
+# AI Agent Evaluation Project — Refund Support Agent
 
 A tool-using customer support agent that handles refund requests. It is built with LangChain's `create_agent` (LangGraph) and Gemini via the native Google GenAI integration, and it is evaluated end-to-end with [deepeval](https://deepeval.com) agent metrics.
 
